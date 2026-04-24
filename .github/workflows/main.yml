@@ -1,0 +1,14 @@
+name: First workflow gitHub action
+
+on: 
+    push:
+        branches: [ main ]
+
+jobs:
+    demo:
+        runs-on: ubuntu-latest
+
+        steps:
+            - name: do_greetings
+              run: echo "Hellow World!"
+        
